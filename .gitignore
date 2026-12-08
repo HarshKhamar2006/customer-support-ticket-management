@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+*.pem
+*.key
+
+# Local database exports and private application data
+*.dump
+*.backup
+*.bak
+*.sqlite
+*.sqlite3
+server/data/*.json
+!server/data/.gitkeep
+uploads/
+server/uploads/
+
+# Build output, caches, and test artifacts
+dist/
+**/dist/
+build/
+coverage/
+.vite/
+**/.vite/
+.turbo/
+*.tsbuildinfo
+npm-debug.log*
+*.log
+
+# Operating system and IDE files
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
